@@ -33,6 +33,7 @@
 | AIHubMix | [官网](https://aihubmix.com/?aff=KIZW) | DeepSeek 和 Qwen 系列价格很有竞争力，稳定性良好，国产模型支持全面。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3, Qwen-Max |
 | API2D | [官网](https://api2d.com/r/245051) | 运营时间较长的国内中转站，用户基数大，支持OpenAI全模型。价格中等，稳定性良好。有专属客服。 | GPT-4o, GPT-4o-mini, Claude-3.5-Sonnet, Claude-3-Haiku +2 |
 | APIyi | [官网](https://api.apiyi.com/register/?aff_code=04v6) | 小众中转站，价格中等偏上。用户反馈较少，稳定性数据不足。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
+| CoderPlan | [官网](https://coderplan.ai) | 面向国内开发者的 LLM API 中转，OpenAI 兼容协议一行配置接入 Claude Code / Codex CLI / Gemini CLI。按量计费无月费，官方约 0.5 折，¥10 起充，支持支付宝/微信。香港/新加坡节点，费用透明可查。 | Claude, GPT, Gemini, DeepSeek, Grok |
 | Fireworks AI | [官网](https://fireworks.ai) | 专注于开源大模型的推理平台，拥有极长的上下文窗口支持（100K+）。模型库丰富，Llama和DeepSeek系列极具价格优势。 | Llama-3.1-70B, Mixtral-8x22B, DeepSeek-V2.5, Qwen-2.5-72B |
 | Groq | [官网](https://groq.com/) | 全球知名AI推理平台，以极低延迟著称。Llama 3.1 70B 价格极具竞争力，适合对延迟敏感的场景。 | Llama-3.1-70B, Llama-3.1-8B, Mixtral-8x7B, Gemma-2-9B |
 | N1N.ai | [官网](https://api.n1n.ai/register?aff=V0qn) | 价格有竞争力，特别是 Claude 3.5 价格较低。稳定性数据中等，速度一般。 | GPT-4o, Claude-3.5-Sonnet, DeepSeek-V3 |
